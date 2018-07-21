@@ -1,1 +1,1 @@
-Welcome to the EU4-FIESTA wiki!
+Będę pisać tu pierdoły przydatne do modowania
